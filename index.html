@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASNAW Motorshop | Malaybalay City</title>
+    <link rel="icon" type="image/png" href="helmet-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="page">
+            <nav aria-label="Main navigation">
+                <a class="header-content" href="index.html#home" aria-label="ASNAW Motorshop home"><img src="helmet-icon.png" alt="" width="50" height="50" id="icon2"><span class="brand-text"><span class="brand-name">ASNAW</span><span class="brand-sub">Motorshop</span></span></a>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero">
+                <div class="hero-copy">
+                    <p class="eyebrow">YOUR LOCAL MOTORSHOP</p>
+                    <h1>Reliable Parts.<br>Honest Repairs.<br><span>Ride with Confidence.</span></h1>
+                    <p>Friendly motorcycle service and dependable parts for riders in Malaybalay.</p>
+                    <div class="hero-links">
+                        <a class="button button-light" href="#featured-products">Browse for Products</a>
+                        <a class="button button-light" href="#featured-services">Learn About Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-carousel" aria-roledescription="carousel" aria-label="Shop photos">
+                        <img src="shop-photo-1.jpg" alt="Shelves of motorcycle engine oil, coolant and cleaners" class="is-active">
+                        <img src="shop-photo-2.jpg" alt="Wall of brake levers, handle grips and brake pads">
+                        <img src="shop-photo-3.jpg" alt="Rack of motorcycle oils and CVT cleaner sprays">
+                        <img src="shop-photo-4.jpg" alt="Wall of motorcycle accessories and small parts">
+                        <img src="shop-photo-5.jpg" alt="Seat cover materials and fenders on display">
+                    <button class="hero-arrow hero-prev" type="button" aria-label="Previous photo">&#8249;</button>
+                    <button class="hero-arrow hero-next" type="button" aria-label="Next photo">&#8250;</button>
+                    <div class="hero-dots">
+                        <button type="button" aria-label="Show photo 1" aria-current="true"></button>
+                        <button type="button" aria-label="Show photo 2"></button>
+                        <button type="button" aria-label="Show photo 3"></button>
+                        <button type="button" aria-label="Show photo 4"></button>
+                        <button type="button" aria-label="Show photo 5"></button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="featured-products" id="featured-products" aria-labelledby="featured-products-title">
+                <div class="section-heading">
+                    <p class="eyebrow">SHOP POPULAR CATEGORIES</p>
+                    <h2 id="featured-products-title">Featured Products</h2>
+                    <p>Find dependable parts and essentials for your next ride or repair.</p>
+                </div>
+                <div class="featured-products-carousel" id="featured-product-carousel" aria-label="Featured products">
+                    <div class="featured-product-slides" aria-live="polite">
+                    <article class="card" role="group" aria-roledescription="slide" aria-label="1 of 6">
+                        <img src="engine-parts-cylinder-block.jpg" alt="Motorcycle engine cylinder block">
+                        <h3>Engine Parts</h3>
+                        <p>From spark plugs and pistons to complete cylinder components.</p>
+                        <a class="button button-light" href="products.html#engine-parts">View Engine Parts</a>
+                    </article>
+                    <article class="card" role="group" aria-roledescription="slide" aria-label="2 of 6" hidden>
+                        <img src="tires-and-wheels-tubeless-tires.jpg" alt="Motorcycle tubeless tire">
+                        <h3>Tires &amp; Wheels</h3>
+                        <p>Tires, tubes, rims, valves, bearings, and tire repair supplies.</p>
+                        <a class="button button-light" href="products.html#tires-wheels">View Tires &amp; Wheels</a>
+                    </article>
+                    <article class="card" role="group" aria-roledescription="slide" aria-label="3 of 6" hidden>
+                        <img src="motorcycle-oils-and-lubricants-engine-oil-1l.jpg" alt="Bottle of motorcycle engine oil">
+                        <h3>Oils &amp; Lubricants</h3>
+                        <p>Engine oil, gear oil, brake fluid, grease, and chain lubricant.</p>
+                        <a class="button button-light" href="products.html#motorcycle-oils-lubricants">View Oils &amp; Lubricants</a>
+                    </article>
+                    <article class="card" role="group" aria-roledescription="slide" aria-label="4 of 6" hidden>
+                        <img src="brake-system-front-brake-pads.jpg" alt="Motorcycle front brake pads">
+                        <h3>Brake System</h3>
+                        <p>Brake pads, shoes, cables, calipers, discs, and brake fluids.</p>
+                        <a class="button button-light" href="products.html#brake-system">View Brake Products</a>
+                    </article>
+                    <article class="card" role="group" aria-roledescription="slide" aria-label="5 of 6" hidden>
+                        <img src="electrical-parts-motorcycle-batteries.webp" alt="Motorcycle battery">
+                        <h3>Electrical Parts</h3>
+                        <p>Batteries, bulbs, CDI units, coils, rectifiers, and switches.</p>
+                        <a class="button button-light" href="products.html#electrical-parts">View Electrical Parts</a>
+                    </article>
+                    <article class="card" role="group" aria-roledescription="slide" aria-label="6 of 6" hidden>
+                        <img src="motorcycle-accessories-top-boxes.jpg" alt="Motorcycle top box accessory">
+                        <h3>Motorcycle Accessories</h3>
+                        <p>Grips, mirrors, phone holders, top boxes, locks, and seat covers.</p>
+                        <a class="button button-light" href="products.html#motorcycle-accessories">View Accessories</a>
+                    </article>
+                    </div>
+                    <div class="featured-product-controls">
+                        <button class="featured-product-button" type="button" aria-label="Show previous featured product">&#8592;</button>
+                        <button class="featured-product-button" type="button" aria-label="Show next featured product">&#8594;</button>
+                    </div>
+                </div>
+                <div class="featured-products-link">
+                    <a class="button button-primary" href="products.html">Browse All Products</a>
+                </div>
+            </section>
+
+            <section class="relax-section" aria-labelledby="relax-section-title">
+                <img class="relax-image" src="motor5.webp" alt="Motorcycle in a quiet outdoor setting" loading="lazy">
+                <div class="relax-copy">
+                    <p class="eyebrow">A LITTLE PEACE OF MIND</p>
+                    <h2 id="relax-section-title">Take a breather. Your ride is in good hands.</h2>
+                    <p>Whether you need a quick check or a repair, we’re here to make it easy. Sit back, ask us what’s next, and get back to the ride you love.</p>
+                    <a class="button button-primary" href="about.html">Learn About Us</a>
+                </div>
+            </section>
+
+            <section class="featured-services" id="featured-services" aria-labelledby="featured-services-title">
+                <div class="section-heading">
+                    <p class="eyebrow">EXPERT CARE FOR YOUR RIDE</p>
+                    <h2 id="featured-services-title">Services to Keep You Moving</h2>
+                    <p>From routine maintenance to more involved repairs, we’re here to help.</p>
+                </div>
+                <div class="featured-services-grid">
+                    <article class="card">
+                        <img class="featured-service-icon" src="icon-product-tools.svg" alt="">
+                        <h3>Repair &amp; Maintenance</h3>
+                        <p>Oil changes, tune-ups, CVT cleaning, and chain and sprocket work.</p>
+                    </article>
+                    <article class="card">
+                        <img class="featured-service-icon" src="icon-product-tools.svg" alt="">
+                        <h3>Tires &amp; Brakes</h3>
+                        <p>Tire and inner tube replacement, vulcanizing, brake pads and brake shoes.</p>
+                    </article>
+                    <article class="card">
+                        <img class="featured-service-icon" src="icon-product-tools.svg" alt="">
+                        <h3>Electrical &amp; Engine</h3>
+                        <p>Wiring, auxiliary lights, top overhaul and general overhaul.</p>
+                    </article>
+                </div>
+                <div class="featured-services-link">
+                    <a class="button button-light" href="services.html">Explore All Services</a>
+                </div>
+            </section>
+
+            <section class="visitor-concerns" id="visitor-concerns" aria-labelledby="visitor-concerns-title">
+                <div class="section-heading">
+                    <p class="eyebrow">HERE TO HELP</p>
+                    <h2 id="visitor-concerns-title">Common Questions &amp; Concerns</h2>
+                    <p>Want to know more before you visit? Here are a few quick answers.</p>
+                </div>
+                <div class="visitor-concerns-list">
+                    <details>
+                        <summary>Can I confirm a product's price and availability?</summary>
+                        <p>Prices and stock can vary by brand and motorcycle model. Contact us with the product you're looking for so we can confirm current details.</p>
+                    </details>
+                    <details>
+                        <summary>How can I check if a part fits my motorcycle?</summary>
+                        <p>Share your motorcycle's make and model along with the part you need, and we can check compatibility and availability.</p>
+                    </details>
+                    <details>
+                        <summary>What repair and maintenance services do you offer?</summary>
+                        <p>Services include oil changes, brake and tire work, chain and sprocket service, CVT cleaning, tune-ups, electrical work, and engine overhauls.</p>
+                    </details>
+                    <details>
+                        <summary>How do I ask about a repair or product?</summary>
+                        <p>Send us a message through the contact page. Include your motorcycle's make and model and what you need help with.</p>
+                    </details>
+                </div>
+                <div class="visitor-concerns-contact">
+                    <a class="button button-primary" href="contact.html">Contact the Shop</a>
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h2>ASNAW Motorshop</h2>
+                <p>Motorcycle parts and service for riders in Malaybalay City.</p>
+            </div>
+            <div>
+                <h2>Visit us</h2>
+                <p>Fortich Street, Barangay 9<br>Malaybalay City, Bukidnon</p>
+                <p>Open daily, 6:30 a.m. – 7:00 p.m.</p>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <p><a href="tel:+639974513660">0997-451-3660</a></p>
+                <p><a href="mailto:asnormacadaag26@gmail.com">asnormacadaag26@gmail.com</a></p>
+                <p><a href="https://www.facebook.com/share/1KHmYA5kYa/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook page</a></p>
+            </div>
+        </div>
+        <p class="footer-note">© 2026 ASNAW Motorshop</p>
+    </footer>
+    <script>
+        const featuredCarousel = document.querySelector("#featured-product-carousel");
+        const featuredSlides = featuredCarousel.querySelectorAll(".featured-product-slides .card");
+        const featuredButtons = featuredCarousel.querySelectorAll(".featured-product-button");
+        let featuredSlideIndex = 0;
+
+        featuredButtons.forEach((button, direction) => {
+            button.addEventListener("click", () => {
+                featuredSlides[featuredSlideIndex].hidden = true;
+                featuredSlideIndex = (featuredSlideIndex + (direction === 0 ? -1 : 1) + featuredSlides.length) % featuredSlides.length;
+                featuredSlides[featuredSlideIndex].hidden = false;
+            });
+        });
+    </script>
+    <script>
+        const hero = document.querySelector(".hero-carousel");
+        const photos = hero.querySelectorAll("img");
+        const dots = hero.querySelectorAll(".hero-dots button");
+        let photoIndex = 0;
+        let timer;
+
+        function showPhoto(next) {
+            photoIndex = (next + photos.length) % photos.length;
+            photos.forEach((photo, i) => photo.classList.toggle("is-active", i === photoIndex));
+            dots.forEach((dot, i) => dot.setAttribute("aria-current", i === photoIndex));
+        }
+
+        function play() {
+            clearInterval(timer);
+            if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+            timer = setInterval(() => showPhoto(photoIndex + 1), 4000);
+        }
+
+        hero.querySelector(".hero-prev").addEventListener("click", () => { showPhoto(photoIndex - 1); play(); });
+        hero.querySelector(".hero-next").addEventListener("click", () => { showPhoto(photoIndex + 1); play(); });
+        dots.forEach((dot, i) => dot.addEventListener("click", () => { showPhoto(i); play(); }));
+        play();
+    </script>
+</body>
+</html>
